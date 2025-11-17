@@ -1,5 +1,5 @@
+com\pageObject\AccountRegistration.class
+com\pageObject\MyAccountpage.class
 com\pageObject\HomePage.class
 com\pageObject\BasePage.class
 com\pageObject\LoginPage.class
-com\pageObject\AccountRegistration.class
-com\pageObject\MyAccountpage.class

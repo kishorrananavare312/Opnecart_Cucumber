@@ -24,6 +24,7 @@ public class TestBase {
 	    	driver=new ChromeDriver();
 		    driver.manage().window().maximize();
 	    	driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
+	    	//driver.manage().timeouts().pageLoadTimeout(Duration.ofSeconds(20));
 	    	driver.get("https://tutorialsninja.com/demo");//getting url from properties file
 	    	
 	    	//Loading config.properties file
