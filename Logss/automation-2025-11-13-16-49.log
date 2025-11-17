@@ -1,0 +1,8 @@
+2025-11-13 16:49:00 [main] INFO  com.stepDefination.AccountRegStep - Valaidating confirmation message
+2025-11-13 16:49:00 [main] INFO  com.stepDefination.AccountRegStep - Account regstration test is finished
+2025-11-13 16:49:00 [main] INFO  com.stepDefination.Loginstep - *********Starting UserLogin testcase**********
+2025-11-13 16:49:03 [main] INFO  com.stepDefination.Loginstep - click on myaccount
+2025-11-13 16:49:03 [main] INFO  com.stepDefination.Loginstep - click on login
+2025-11-13 16:49:04 [main] INFO  com.stepDefination.Loginstep - Providing login details
+2025-11-13 16:49:04 [main] INFO  com.stepDefination.Loginstep - Valaidating confirmation message
+2025-11-13 16:49:05 [main] INFO  com.stepDefination.Loginstep - login test is finished
