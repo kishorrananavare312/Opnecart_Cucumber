@@ -5,6 +5,7 @@ import java.io.IOException;
 import java.time.Duration;
 import java.util.Properties;
 import java.util.Random;
+
 import org.apache.commons.text.RandomStringGenerator;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
@@ -69,5 +70,29 @@ public class TestBase {
 		        String letters = randomstring();
 		        return number + "@" + letters;
 		}
+		
+		/*public String CaptureScreen(String tname) {
+			String timestamp = new SimpleDateFormat("yyyy.MM.dd.HH.mm.ss").format(new Date());
+
+			TakesScreenshot takescreenshot = (TakesScreenshot) driver;
+			File sourcefile = takescreenshot.getScreenshotAs(OutputType.FILE);
+
+			String Targepathtfile = System.getProperty("user.dir") + "\\Screenshots\\" + tname + "_" + timestamp + ".png";
+			File Targetfile = new File(Targepathtfile);
+
+			try {
+
+				Targetfile.getParentFile().mkdirs();
+
+				// Copy file using FileUtils (more reliable)
+				FileUtils.copyFile(sourcefile, Targetfile);
+
+				System.out.println("Screenshot saved: " + Targepathtfile);
+			} catch (Exception e) {
+				e.printStackTrace();
+			}
+
+			return Targepathtfile;
+		}*/
 }
 

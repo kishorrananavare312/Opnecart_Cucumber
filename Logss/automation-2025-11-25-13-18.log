@@ -1,0 +1,6 @@
+2025-11-25 13:18:44 [main] INFO  com.stepDefination.AccountRegStep - *********Starting Accountregitration testcase**********
+2025-11-25 13:18:46 [main] INFO  com.stepDefination.AccountRegStep - click on myaccount
+2025-11-25 13:18:47 [main] INFO  com.stepDefination.AccountRegStep - click on register
+2025-11-25 13:18:47 [main] INFO  com.stepDefination.AccountRegStep - Providing customer details
+2025-11-25 13:18:51 [main] INFO  com.stepDefination.AccountRegStep - Valaidating confirmation message
+2025-11-25 13:18:51 [main] ERROR com.stepDefination.AccountRegStep - Test failed

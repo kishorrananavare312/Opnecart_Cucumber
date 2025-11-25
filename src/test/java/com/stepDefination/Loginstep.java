@@ -60,6 +60,9 @@ public class Loginstep extends TestBase{
 		}
 	    catch (Exception e) {
 			 logger.error("Exception occurred during login test: " + e.getMessage(), e);
+			 logger.error("Test failed");
+			 //String screenshotPath = CaptureScreen("UserLoginFailure");
+			 //logger.info("Screenshot taken: " + screenshotPath);
 			 Assert.fail("Test failed due to exception: " + e.getMessage());
 			//Assert.fail();
 		}
@@ -67,7 +70,7 @@ public class Loginstep extends TestBase{
 		logger.info("login test is finished");
 		teardown();
 	}
-	
+
 	
 	
 

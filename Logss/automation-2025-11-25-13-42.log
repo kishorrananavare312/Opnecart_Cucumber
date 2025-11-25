@@ -1,0 +1,4 @@
+2025-11-25 13:42:54 [main] INFO  com.stepDefination.AccountRegStep - *********Starting Accountregitration testcase**********
+2025-11-25 13:42:57 [main] INFO  com.stepDefination.AccountRegStep - click on myaccount
+2025-11-25 13:42:57 [main] INFO  com.stepDefination.AccountRegStep - click on register
+2025-11-25 13:42:58 [main] INFO  com.stepDefination.AccountRegStep - Providing customer details
