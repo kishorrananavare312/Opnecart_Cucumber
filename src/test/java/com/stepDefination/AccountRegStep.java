@@ -67,7 +67,7 @@ public class AccountRegStep extends TestBase{
     
 		String msg=acc.confirmationmsg();
 		
-		if(msg.equals("Your Account Has Been Createdd!"))
+		if(msg.equals("Your Account Has Been Created!"))
 				{
 					Assert.assertTrue(true);
 				}
